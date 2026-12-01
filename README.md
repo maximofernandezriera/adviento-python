@@ -5,8 +5,8 @@ Calendario de adviento de Python para alumnado principiante. La actividad es vol
 ## Qué contiene este repositorio
 
 - Web estática para GitHub Pages: calendario, reglas, ranking y soluciones.
-- Notebooks de los días 1-7, listos para abrir en Colab.
-- Plantilla de notebook para crear los retos restantes.
+- Notebooks de los días 1-20, listos para abrir en Colab.
+- Plantilla de notebook usada como referencia de estructura.
 - Script de Google Apps Script para montar el formulario, la hoja privada de entregas y la hoja pública de clasificación.
 
 ## Publicar la web
@@ -49,8 +49,8 @@ Las soluciones de referencia se generan en el repositorio privado. La web está 
 
 ## Estado actual
 
-- Días 1-7: retos completos y validados con soluciones de referencia.
-- Días 8-20: huecos visibles en el calendario, pendientes de una fase posterior.
+- Días 1-20: retos completos y validados con soluciones de referencia.
+- Días 18-20: misión final encadenada en tres partes.
 - Ranking: estructura lista; muestra datos provisionales hasta conectar la hoja pública.
 
 ## Probar en local

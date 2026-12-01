@@ -21,7 +21,20 @@ const CODIGOS = {
   4: { base: "AVP-04-BASE-ALMACEN", bonus: "AVP-04-BONUS-SELECCION" },
   5: { base: "AVP-05-BASE-PESO", bonus: "AVP-05-BONUS-MAXIMO" },
   6: { base: "AVP-06-BASE-CINTA", bonus: "AVP-06-BONUS-ETIQUETAS" },
-  7: { base: "AVP-07-BASE-TRINEO", bonus: "AVP-07-BONUS-VIAJES" }
+  7: { base: "AVP-07-BASE-TRINEO", bonus: "AVP-07-BONUS-VIAJES" },
+  8: { base: "AVP-08-BASE-FACTURA", bonus: "AVP-08-BONUS-MENSAJE" },
+  9: { base: "AVP-09-BASE-SACO", bonus: "AVP-09-BONUS-REPETIDOS" },
+  10: { base: "AVP-10-BASE-VOCALES", bonus: "AVP-10-BONUS-CONSONANTES" },
+  11: { base: "AVP-11-BASE-INVENTARIO", bonus: "AVP-11-BONUS-STOCK" },
+  12: { base: "AVP-12-BASE-PEDIDO", bonus: "AVP-12-BONUS-VALOR" },
+  13: { base: "AVP-13-BASE-VALIDOS", bonus: "AVP-13-BONUS-RESUMEN" },
+  14: { base: "AVP-14-BASE-FAX", bonus: "AVP-14-BONUS-URGENTES" },
+  15: { base: "AVP-15-BASE-DUPLICADO", bonus: "AVP-15-BONUS-REPETIDOS" },
+  16: { base: "AVP-16-BASE-ROBOT", bonus: "AVP-16-BONUS-RECORRIDO" },
+  17: { base: "AVP-17-BASE-PIEZAS", bonus: "AVP-17-BONUS-FILTRO" },
+  18: { base: "AVP-18-BASE-JEFE1", bonus: "AVP-18-BONUS-ALARMAS" },
+  19: { base: "AVP-19-BASE-JEFE2", bonus: "AVP-19-BONUS-PRIORIDAD" },
+  20: { base: "AVP-20-BASE-ERROR25", bonus: "AVP-20-BONUS-INFORME" }
 };
 
 const CAMPOS = {
@@ -47,7 +60,7 @@ function instalarAdviento() {
   formulario.addTextItem().setTitle(CAMPOS.grupo).setRequired(true).setHelpText("Por ejemplo: Grupo A. Escríbelo igual que te indique tu profesor.");
   formulario.addTextItem().setTitle(CAMPOS.equipo).setRequired(true).setHelpText("Nombre de tu equipo, sin nombres reales de personas.");
   formulario.addTextItem().setTitle(CAMPOS.alias).setRequired(true).setHelpText("Tu alias. No uses apellidos.");
-  formulario.addListItem().setTitle(CAMPOS.dia).setRequired(true).setChoiceValues(["1", "2", "3", "4", "5", "6", "7"]);
+  formulario.addListItem().setTitle(CAMPOS.dia).setRequired(true).setChoiceValues(["1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12", "13", "14", "15", "16", "17", "18", "19", "20"]);
   formulario.addListItem().setTitle(CAMPOS.tipo).setRequired(true).setChoiceValues(["base", "bonus"]);
   formulario.addTextItem().setTitle(CAMPOS.codigo).setRequired(true).setHelpText("Cópialo exactamente de la última celda de tests del notebook.");
 

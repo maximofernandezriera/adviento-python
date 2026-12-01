@@ -37,7 +37,7 @@ Contiene:
 
 - respuestas del formulario;
 - pestaña `EQUIPOS`, donde puedes registrar miembros;
-- pestaña `CODIGOS`, con los códigos válidos de los días 1-7;
+- pestaña `CODIGOS`, con los códigos válidos de los días 1-20;
 - pestaña `CONTROL`, con las URLs importantes.
 
 ### Hoja pública

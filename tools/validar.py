@@ -29,10 +29,21 @@ for ruta in ROOT.glob("notebooks/*.ipynb"):
     except Exception as exc:
         errores.append(f"{ruta.relative_to(ROOT)}: notebook inválido: {exc}")
 
+ruta_calendario = ROOT / "data" / "calendario.json"
+if ruta_calendario.exists():
+    calendario = json.loads(ruta_calendario.read_text())
+    if calendario.get("diasListos") != 20:
+        errores.append("data/calendario.json: diasListos no es 20")
+    if len(calendario.get("dias", [])) != 20:
+        errores.append("data/calendario.json: no hay 20 días")
+    for dia in calendario.get("dias", []):
+        if dia.get("estado") == "listo" and not (ROOT / dia.get("notebook", "")).exists():
+            errores.append(f"data/calendario.json: falta el notebook del día {dia.get('dia')}")
+
 script_puntuacion = ROOT / "google-apps-script" / "Code.gs"
 if script_puntuacion.exists():
     texto_script = script_puntuacion.read_text()
-    for dia in range(1, 8):
+    for dia in range(1, 21):
         ruta = ROOT / "notebooks" / f"dia-{dia:02d}.ipynb"
         if not ruta.exists():
             continue

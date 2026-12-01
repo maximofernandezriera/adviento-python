@@ -24,7 +24,7 @@ Los tests visibles son una decisión deliberada. La actividad no evalúa; enseñ
 
 ## Límites de dificultad
 
-Los días 1-7 usan:
+Los retos usan:
 
 - variables y strings;
 - índices y slicing;
@@ -32,13 +32,14 @@ Los días 1-7 usan:
 - listas;
 - bucles for y while;
 - condicionales;
+- diccionarios;
 - funciones con return.
 
-No usan ficheros, clases, comprensiones de listas, librerías externas ni estructuras de datos anidadas.
+No usan ficheros, clases, comprensiones de listas ni librerías externas. Los días 1-17 evitan estructuras de datos anidadas; los jefes finales 18-20 combinan listas y diccionarios de forma guiada.
 
-## Progresión preparada para días 8-20
+## Progresión implementada en los días 8-20
 
-Los huecos del calendario ya reservan esta progresión:
+La progresión final es:
 
 - 8: funciones;
 - 9: modificación de listas;
