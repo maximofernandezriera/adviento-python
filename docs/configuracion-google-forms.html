@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Configuración de puntuación — Adviento.py</title>
+  <link rel="stylesheet" href="../assets/estilo.css">
+</head>
+<body>
+  <header class="cabecera cabecera-pequena">
+    <nav class="nav" aria-label="Principal">
+      <a class="marca" href="../index.html">Adviento.py</a>
+      <div class="nav-enlaces">
+        <a href="../index.html#calendario">Calendario</a>
+        <a href="../ranking.html">Ranking</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="pagina-texto">
+    <p class="etiqueta">Profesorado</p>
+    <h1>Configuración de puntuación</h1>
+    <p>La web ya está preparada. Falta conectar el formulario real de Google con la hoja pública de clasificación.</p>
+
+    <section class="tarjeta-texto">
+      <h2>Montaje automático</h2>
+      <ol>
+        <li>Abre el archivo <code>google-apps-script/Code.gs</code> del repositorio.</li>
+        <li>Cópialo en un proyecto nuevo de Google Apps Script.</li>
+        <li>Ejecuta <code>instalarAdviento()</code> y acepta los permisos.</li>
+        <li>Abre la hoja privada creada y entra en la pestaña <code>CONTROL</code>.</li>
+        <li>Copia la URL del formulario y la URL de la hoja pública en <code>data/config.json</code>.</li>
+        <li>Sube el cambio al repositorio.</li>
+      </ol>
+    </section>
+
+    <section class="tarjeta-texto">
+      <h2>Privacidad</h2>
+      <p>El formulario no recoge correos. La hoja pública solo muestra equipos, puntos medios y participación; los alias quedan en la hoja privada.</p>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,11 @@
+{
+  "modo": "provisional",
+  "aviso": "Datos de demostración. Se sustituirán por la clasificación calculada en Google Sheets.",
+  "mejoresRetosContabilizados": 12,
+  "equipos": [
+    {"grupo": "Grupo A", "equipo": "Reno Compilador", "puntos": 0, "participacion": 0},
+    {"grupo": "Grupo A", "equipo": "Elfo Binario", "puntos": 0, "participacion": 0},
+    {"grupo": "Grupo B", "equipo": "Polo Norte Runtime", "puntos": 0, "participacion": 0},
+    {"grupo": "Grupo B", "equipo": "Duende Debug", "puntos": 0, "participacion": 0}
+  ]
+}

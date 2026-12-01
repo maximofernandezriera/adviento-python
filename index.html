@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Adviento.py — Error 25: Navidad no encontrada</title>
+  <meta name="description" content="Calendario de adviento de Python para alumnado principiante.">
+  <link rel="stylesheet" href="assets/estilo.css">
+</head>
+<body>
+  <header class="cabecera">
+    <nav class="nav" aria-label="Principal">
+      <a class="marca" href="index.html">Adviento.py</a>
+      <div class="nav-enlaces">
+        <a href="reglas.html">Reglas</a>
+        <a href="ranking.html">Ranking</a>
+        <a href="soluciones.html">Soluciones</a>
+        <button id="boton-proyeccion" class="boton boton-secundario" type="button">Modo proyección</button>
+      </div>
+    </nav>
+    <section class="hero">
+      <p class="etiqueta">Del 1 al 20 de diciembre</p>
+      <h1>Error 25: Navidad no encontrada</h1>
+      <p class="hero-texto">La máquina central del Polo Norte se ha averiado. Cada día abrirás una puerta, resolverás un reto corto de Python y devolverás un poco de orden al almacén.</p>
+      <div class="hero-acciones">
+        <a class="boton" href="#calendario">Abrir el calendario</a>
+        <a class="boton boton-secundario" href="reglas.html">Cómo se juega</a>
+      </div>
+    </section>
+  </header>
+
+  <main>
+    <section class="panel estado-panel" aria-live="polite">
+      <div>
+        <h2>Estado de la misión</h2>
+        <p id="estado-mision">Cargando calendario…</p>
+      </div>
+      <div class="contadores">
+        <div><strong id="contador-listos">0</strong><span>retos listos</span></div>
+        <div><strong id="contador-abiertos">0</strong><span>puertas abiertas</span></div>
+        <div><strong id="contador-falta">0</strong><span>días activos</span></div>
+      </div>
+    </section>
+
+    <section id="calendario" class="seccion">
+      <div class="seccion-cabecera">
+        <p class="etiqueta">Calendario</p>
+        <h2>Veinte puertas, una máquina por reparar</h2>
+        <p>Los retos base duran entre 10 y 15 minutos. El bonus es opcional. Las puertas se desbloquean por fecha, aunque puedes revisar los retos ya abiertos cuando quieras.</p>
+      </div>
+      <div id="grid-calendario" class="grid-calendario" aria-live="polite"></div>
+      <p class="nota">Para pruebas del profesorado: añade <code>?demo=1</code> a la URL y se mostrarán abiertos todos los retos ya preparados.</p>
+    </section>
+
+    <section class="seccion dos-columnas">
+      <article class="tarjeta-texto">
+        <h2>Qué necesitas</h2>
+        <ul class="lista-limpia">
+          <li>Un navegador.</li>
+          <li>Google Colab, como en clase.</li>
+          <li>Tu alias y el nombre de tu equipo.</li>
+          <li>Diez o quince minutos por reto.</li>
+        </ul>
+      </article>
+      <article class="tarjeta-texto">
+        <h2>Qué no hace falta</h2>
+        <ul class="lista-limpia">
+          <li>Crear una cuenta nueva.</li>
+          <li>Saber programar a toda velocidad.</li>
+          <li>Instalar nada en el ordenador.</li>
+          <li>Hacer todos los días para participar.</li>
+        </ul>
+      </article>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <p>Material de práctica voluntaria. Sin nota, sin prisa y sin ranking individual público.</p>
+  </footer>
+
+  <script src="assets/comun.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>

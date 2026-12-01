@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ranking — Adviento.py</title>
+  <link rel="stylesheet" href="assets/estilo.css">
+</head>
+<body>
+  <header class="cabecera cabecera-pequena">
+    <nav class="nav" aria-label="Principal">
+      <a class="marca" href="index.html">Adviento.py</a>
+      <div class="nav-enlaces">
+        <a href="index.html#calendario">Calendario</a>
+        <a href="reglas.html">Reglas</a>
+        <a href="soluciones.html">Soluciones</a>
+        <button id="boton-proyeccion" class="boton boton-secundario" type="button">Modo proyección</button>
+      </div>
+    </nav>
+  </header>
+
+  <main class="pagina-texto">
+    <p class="etiqueta">Ranking</p>
+    <h1>Clasificación por equipos</h1>
+    <p>La clasificación pública usa nombres de equipo. Los alias individuales quedan solo en la hoja privada del profesorado.</p>
+
+    <section id="zona-formulario" class="panel accion-panel"></section>
+    <section id="zona-ranking" class="panel ranking-panel" aria-live="polite"></section>
+
+    <section class="tarjeta-texto">
+      <h2>Qué significa la tabla</h2>
+      <p>Los puntos del equipo son la media de los puntos de sus integrantes. Cada persona suma 2 puntos por reto base y 1 por bonus; solo cuentan sus 12 mejores resultados. Así un día malo no arruina la clasificación.</p>
+    </section>
+  </main>
+
+  <script src="assets/comun.js"></script>
+  <script src="assets/ranking.js"></script>
+</body>
+</html>

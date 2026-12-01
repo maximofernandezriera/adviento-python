@@ -1,0 +1,8 @@
+{
+  "nota": "Sustituir por los equipos reales de cada grupo. No usar apellidos ni datos personales.",
+  "grupos": {
+    "Grupo A": ["Reno Compilador", "Elfo Binario", "Trineo Recursivo", "Cascabel Syntax"],
+    "Grupo B": ["Polo Norte Runtime", "Duende Debug", "Copo Booleano", "Variable Noel"],
+    "Grupo C": ["Bucle de Adviento", "Tupla de Nieve", "String Lights", "Lista de Reyes"]
+  }
+}

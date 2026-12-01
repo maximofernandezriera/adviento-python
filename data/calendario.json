@@ -1,0 +1,298 @@
+{
+  "titulo": "Adviento.py",
+  "subtitulo": "Error 25: Navidad no encontrada",
+  "descripcion": "Veinte retos cortos de Python para reparar la máquina de Navidad antes del día 20.",
+  "inicio": "2026-12-01",
+  "fin": "2026-12-20",
+  "diasListos": 7,
+  "dias": [
+    {
+      "dia": 1,
+      "fecha": "2026-12-01",
+      "titulo": "La impresora de etiquetas",
+      "estado": "listo",
+      "conceptos": ["variables", "strings", "f-strings"],
+      "historia": "La máquina central del Polo Norte ha despertado con un mensaje inquietante: Error 25, Navidad no encontrada. El primer módulo averiado es la impresora de etiquetas: sin etiquetas correctas, ningún regalo puede salir del almacén.",
+      "objetivo": "Crear textos formateados a partir de variables sencillas.",
+      "reto": "Completa las funciones que generan etiquetas y resúmenes de pedidos con el formato exacto pedido.",
+      "bonus": "Crea un código corto de pedido usando letras iniciales y longitudes de texto.",
+      "notebook": "notebooks/dia-01.ipynb",
+      "pistas": [
+        "La letra f antes de una cadena permite insertar variables entre llaves.",
+        "Los espacios y las palabras exactas importan: una etiqueta casi igual no es igual.",
+        "Si un test falla, compara carácter por carácter el resultado esperado y el obtenido."
+      ]
+    },
+    {
+      "dia": 2,
+      "fecha": "2026-12-02",
+      "titulo": "Mensajes del revés",
+      "estado": "listo",
+      "conceptos": ["strings", "slicing", "índices"],
+      "historia": "El panel de control muestra los mensajes al revés. Los elfos dicen que es una medida de seguridad; tú sospechas que simplemente alguien programó mal el visor.",
+      "objetivo": "Practicar cortes de cadenas y lectura de caracteres.",
+      "reto": "Invierte mensajes y extrae fragmentos concretos usando slicing.",
+      "bonus": "Descifra un mensaje tomando solo los caracteres que están en posiciones alternas.",
+      "notebook": "notebooks/dia-02.ipynb",
+      "pistas": [
+        "El slicing tiene inicio, fin y paso.",
+        "Un paso negativo recorre la cadena hacia atrás.",
+        "No hace falta un bucle para invertir una cadena en Python."
+      ]
+    },
+    {
+      "dia": 3,
+      "fecha": "2026-12-03",
+      "titulo": "La lista mal escrita",
+      "estado": "listo",
+      "conceptos": ["métodos de strings", "strip", "upper", "title"],
+      "historia": "La lista de destinatarios llega llena de espacios, mayúsculas improvisadas y códigos sucios. La máquina no admite excusas: hay que limpiar los datos antes de que se cierre la primera remesa.",
+      "objetivo": "Normalizar texto con métodos de cadenas.",
+      "reto": "Limpia nombres y códigos para que tengan un formato uniforme.",
+      "bonus": "Cuenta letras mayúsculas recorriendo una cadena.",
+      "notebook": "notebooks/dia-03.ipynb",
+      "pistas": [
+        "strip quita espacios al principio y al final, no en medio.",
+        "title coloca mayúscula inicial en cada palabra.",
+        "replace devuelve una cadena nueva; no modifica la original."
+      ]
+    },
+    {
+      "dia": 4,
+      "fecha": "2026-12-04",
+      "titulo": "El almacén interminable",
+      "estado": "listo",
+      "conceptos": ["listas", "índices", "slicing"],
+      "historia": "El almacén se organiza como una larga estantería. Cada regalo ocupa una posición y los operarios hablan de índices como si fueran direcciones secretas.",
+      "objetivo": "Seleccionar elementos y trozos de una lista.",
+      "reto": "Recupera regalos por posición, encuentra el regalo central y recorta bandejas de trabajo.",
+      "bonus": "Construye una selección de regalos a partir de una lista de posiciones.",
+      "notebook": "notebooks/dia-04.ipynb",
+      "pistas": [
+        "El primer elemento está en la posición 0.",
+        "El índice -1 apunta al último elemento.",
+        "len(lista) // 2 da una posición entera."
+      ]
+    },
+    {
+      "dia": 5,
+      "fecha": "2026-12-05",
+      "titulo": "La cuenta del peso",
+      "estado": "listo",
+      "conceptos": ["listas", "for", "acumuladores"],
+      "historia": "La báscula del trineo se ha roto. No puedes meter todos los regalos sin comprobar cuánto pesan, y hacerlo a mano uno por uno sería una mala manera de pasar diciembre.",
+      "objetivo": "Recorrer listas con for y acumular resultados.",
+      "reto": "Calcula pesos totales y cuenta cuántos paquetes superan un límite.",
+      "bonus": "Encuentra el paquete más pesado sin usar la función max.",
+      "notebook": "notebooks/dia-05.ipynb",
+      "pistas": [
+        "Un acumulador empieza con un valor inicial, normalmente cero.",
+        "Dentro del bucle se actualiza el acumulador.",
+        "Guarda el valor más grande visto hasta el momento."
+      ]
+    },
+    {
+      "dia": 6,
+      "fecha": "2026-12-06",
+      "titulo": "La cinta clasificadora",
+      "estado": "listo",
+      "conceptos": ["condicionales", "for", "listas"],
+      "historia": "La cinta clasificadora mezcla regalos ligeros, medios y pesados. Si un paquete pesado cae en la caja equivocada, el sistema entra en modo pánico.",
+      "objetivo": "Tomar decisiones con if, elif y else dentro de recorridos sencillos.",
+      "reto": "Clasifica regalos por peso y resume cuántos hay de cada tipo.",
+      "bonus": "Genera la lista completa de etiquetas de clasificación.",
+      "notebook": "notebooks/dia-06.ipynb",
+      "pistas": [
+        "Piensa primero en los límites exactos: menor, menor o igual, mayor.",
+        "elif evita comprobar condiciones que ya no pueden cumplirse.",
+        "Para contar tipos distintos necesitas tres contadores independientes."
+      ]
+    },
+    {
+      "dia": 7,
+      "fecha": "2026-12-07",
+      "titulo": "La carga del trineo",
+      "estado": "listo",
+      "conceptos": ["while", "listas", "condiciones de parada"],
+      "historia": "El trineo no puede superar su capacidad máxima. Los regalos llegan en orden y hay que cargarlos hasta que el siguiente ya no quepa.",
+      "objetivo": "Usar while con una condición que depende de varios datos.",
+      "reto": "Calcula cuántos regalos entran en el trineo y cuánto peso acumulan.",
+      "bonus": "Calcula cuántos viajes harían falta para repartir toda la carga.",
+      "notebook": "notebooks/dia-07.ipynb",
+      "pistas": [
+        "Necesitas un índice para saber qué regalo toca cargar.",
+        "Comprueba que queda un regalo antes de mirar su peso.",
+        "La condición del while debe impedir pasarte de la capacidad."
+      ]
+    },
+    {
+      "dia": 8,
+      "fecha": "2026-12-08",
+      "titulo": "Funciones para elfos cansados",
+      "estado": "preparacion",
+      "conceptos": ["funciones", "parámetros", "return"],
+      "historia": "Los elfos repiten el mismo cálculo una y otra vez. Es el momento de empaquetar ese trabajo en funciones.",
+      "objetivo": "Definir funciones pequeñas y reutilizables.",
+      "reto": "En preparación.",
+      "bonus": "En preparación.",
+      "notebook": "notebooks/dia-08.ipynb",
+      "pistas": []
+    },
+    {
+      "dia": 9,
+      "fecha": "2026-12-09",
+      "titulo": "El saco cambiante",
+      "estado": "preparacion",
+      "conceptos": ["listas", "append", "remove", "sort"],
+      "historia": "El saco de regalos cambia a cada minuto: entran paquetes, salen paquetes y algunos se cuelan donde no deben.",
+      "objetivo": "Modificar listas de forma controlada.",
+      "reto": "En preparación.",
+      "bonus": "En preparación.",
+      "notebook": "notebooks/dia-09.ipynb",
+      "pistas": []
+    },
+    {
+      "dia": 10,
+      "fecha": "2026-12-10",
+      "titulo": "Códigos con vocales",
+      "estado": "preparacion",
+      "conceptos": ["strings", "for", "contadores"],
+      "historia": "Un panel antiguo solo acepta códigos con el equilibrio correcto de letras.",
+      "objetivo": "Contar caracteres recorriendo cadenas.",
+      "reto": "En preparación.",
+      "bonus": "En preparación.",
+      "notebook": "notebooks/dia-10.ipynb",
+      "pistas": []
+    },
+    {
+      "dia": 11,
+      "fecha": "2026-12-11",
+      "titulo": "El inventario encantado",
+      "estado": "preparacion",
+      "conceptos": ["diccionarios", "claves", "valores"],
+      "historia": "La máquina necesita saber cuántos regalos hay de cada tipo, y las listas empiezan a quedarse cortas.",
+      "objetivo": "Crear y consultar diccionarios.",
+      "reto": "En preparación.",
+      "bonus": "En preparación.",
+      "notebook": "notebooks/dia-11.ipynb",
+      "pistas": []
+    },
+    {
+      "dia": 12,
+      "fecha": "2026-12-12",
+      "titulo": "El más pedido",
+      "estado": "preparacion",
+      "conceptos": ["diccionarios", "for", "comparaciones"],
+      "historia": "Los elfos discuten sobre cuál es el regalo más pedido. La respuesta está escondida en el inventario.",
+      "objetivo": "Recorrer diccionarios y encontrar máximos.",
+      "reto": "En preparación.",
+      "bonus": "En preparación.",
+      "notebook": "notebooks/dia-12.ipynb",
+      "pistas": []
+    },
+    {
+      "dia": 13,
+      "fecha": "2026-12-13",
+      "titulo": "Pedidos sospechosos",
+      "estado": "preparacion",
+      "conceptos": ["listas", "funciones", "validación"],
+      "historia": "Algunos pedidos llegan incompletos. Antes de prepararlos hay que separar los válidos de los imposibles.",
+      "objetivo": "Filtrar datos usando funciones y bucles.",
+      "reto": "En preparación.",
+      "bonus": "En preparación.",
+      "notebook": "notebooks/dia-13.ipynb",
+      "pistas": []
+    },
+    {
+      "dia": 14,
+      "fecha": "2026-12-14",
+      "titulo": "El fax del Polo Norte",
+      "estado": "preparacion",
+      "conceptos": ["split", "strings", "conversión de tipos"],
+      "historia": "Los pedidos llegan como líneas de texto separadas por punto y coma. Bienvenido al sistema más moderno del Polo Norte: un fax.",
+      "objetivo": "Dividir cadenas y convertir datos sencillos.",
+      "reto": "En preparación.",
+      "bonus": "En preparación.",
+      "notebook": "notebooks/dia-14.ipynb",
+      "pistas": []
+    },
+    {
+      "dia": 15,
+      "fecha": "2026-12-15",
+      "titulo": "El regalo duplicado",
+      "estado": "preparacion",
+      "conceptos": ["diccionarios", "conteo", "listas"],
+      "historia": "Hay códigos repetidos en la remesa. Encontrar el duplicado evitará que alguien reciba dos regalos y otro ninguno.",
+      "objetivo": "Contar apariciones con diccionarios.",
+      "reto": "En preparación.",
+      "bonus": "En preparación.",
+      "notebook": "notebooks/dia-15.ipynb",
+      "pistas": []
+    },
+    {
+      "dia": 16,
+      "fecha": "2026-12-16",
+      "titulo": "El robot del almacén",
+      "estado": "preparacion",
+      "conceptos": ["while", "simulación", "strings"],
+      "historia": "Un robot recorre el pasillo siguiendo instrucciones. Si se equivoca, acaba mirando fijamente una estantería de muñecos de nieve.",
+      "objetivo": "Simular movimientos paso a paso.",
+      "reto": "En preparación.",
+      "bonus": "En preparación.",
+      "notebook": "notebooks/dia-16.ipynb",
+      "pistas": []
+    },
+    {
+      "dia": 17,
+      "fecha": "2026-12-17",
+      "titulo": "Dividir para repartir",
+      "estado": "preparacion",
+      "conceptos": ["funciones", "descomposición", "tests"],
+      "historia": "El programa del reparto empieza a crecer. Toca separarlo en piezas pequeñas que se puedan probar.",
+      "objetivo": "Dividir un problema en funciones con responsabilidades claras.",
+      "reto": "En preparación.",
+      "bonus": "En preparación.",
+      "notebook": "notebooks/dia-17.ipynb",
+      "pistas": []
+    },
+    {
+      "dia": 18,
+      "fecha": "2026-12-18",
+      "titulo": "Jefe final I: pedidos válidos",
+      "estado": "preparacion",
+      "conceptos": ["repaso", "listas", "diccionarios", "funciones"],
+      "historia": "La máquina central enciende sus luces rojas. Primer paso del jefe final: decidir qué pedidos pueden prepararse.",
+      "objetivo": "Combinar validación, listas y diccionarios.",
+      "reto": "En preparación.",
+      "bonus": "En preparación.",
+      "notebook": "notebooks/dia-18.ipynb",
+      "pistas": []
+    },
+    {
+      "dia": 19,
+      "fecha": "2026-12-19",
+      "titulo": "Jefe final II: la carga perfecta",
+      "estado": "preparacion",
+      "conceptos": ["repaso", "while", "acumuladores"],
+      "historia": "Los pedidos válidos ya están listos. Ahora hay que colocarlos en el trineo sin superar la capacidad.",
+      "objetivo": "Combinar recorridos, decisiones y acumuladores.",
+      "reto": "En preparación.",
+      "bonus": "En preparación.",
+      "notebook": "notebooks/dia-19.ipynb",
+      "pistas": []
+    },
+    {
+      "dia": 20,
+      "fecha": "2026-12-20",
+      "titulo": "Jefe final III: Error 25 corregido",
+      "estado": "preparacion",
+      "conceptos": ["repaso final", "funciones", "strings", "listas", "diccionarios"],
+      "historia": "Último arranque de la máquina. Si el reparto sale bien, la Navidad quedará restaurada y el Error 25 pasará a ser una leyenda del almacén.",
+      "objetivo": "Resolver una misión final dividida en varias funciones.",
+      "reto": "En preparación.",
+      "bonus": "En preparación.",
+      "notebook": "notebooks/dia-20.ipynb",
+      "pistas": []
+    }
+  ]
+}
