@@ -29,6 +29,25 @@ for ruta in ROOT.glob("notebooks/*.ipynb"):
     except Exception as exc:
         errores.append(f"{ruta.relative_to(ROOT)}: notebook inválido: {exc}")
 
+script_puntuacion = ROOT / "google-apps-script" / "Code.gs"
+if script_puntuacion.exists():
+    texto_script = script_puntuacion.read_text()
+    for dia in range(1, 8):
+        ruta = ROOT / "notebooks" / f"dia-{dia:02d}.ipynb"
+        if not ruta.exists():
+            continue
+        notebook = json.loads(ruta.read_text())
+        contenido = "\n".join(
+            "".join(celda["source"]) if isinstance(celda["source"], list) else celda["source"]
+            for celda in notebook["cells"]
+        )
+        for tipo in ("BASE", "BONUS"):
+            encontrados = re.findall(rf"AVP-{dia:02d}-{tipo}-[A-Z0-9-]+", contenido)
+            if len(encontrados) != 1:
+                errores.append(f"{ruta.relative_to(ROOT)}: código {tipo} ambiguo o ausente")
+            elif encontrados[0] not in texto_script:
+                errores.append(f"{ruta.relative_to(ROOT)}: código {tipo} no está en Code.gs")
+
 for ruta in list(ROOT.glob("*.html")) + list((ROOT / "docs").glob("*.html")):
     texto = ruta.read_text()
     for enlace in re.findall(r'(?:href|src)="([^"]+)"', texto):
