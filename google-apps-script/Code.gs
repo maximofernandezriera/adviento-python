@@ -79,7 +79,7 @@ function instalarAdviento() {
 function prepararHojaControl(privada, publica, formulario) {
   let hoja = privada.getSheetByName("CONTROL") || privada.insertSheet("CONTROL");
   hoja.clear();
-  hoja.getRange(1, 1, 8, 2).setValues([
+  hoja.getRange(1, 1, 9, 2).setValues([
     ["Elemento", "Valor"],
     ["URL del formulario", formulario.getPublishedUrl()],
     ["URL de la hoja pública", publica.getUrl()],
@@ -87,6 +87,7 @@ function prepararHojaControl(privada, publica, formulario) {
     ["Actualización", "Automática cada cinco minutos"],
     ["Retos contados", MEJORES_RETOS_CONTADOS],
     ["Privacidad", "No compartas esta hoja privada con alumnado"],
+    ["Equipos", "Rellena la pestaña EQUIPOS para calcular participación sobre la plantilla completa"],
     ["Siguiente paso", "Copia las dos primeras URLs en data/config.json del repositorio público"]
   ]);
   hoja.autoResizeColumns(1, 2);
@@ -95,10 +96,8 @@ function prepararHojaControl(privada, publica, formulario) {
 function prepararHojaEquipos(privada) {
   let hoja = privada.getSheetByName("EQUIPOS") || privada.insertSheet("EQUIPOS");
   hoja.clear();
-  hoja.getRange(1, 1, 4, 3).setValues([
+  hoja.getRange(1, 1, 2, 3).setValues([
     ["Clase o grupo", "Equipo", "Alias"],
-    ["Grupo A", "Equipo de ejemplo", "alias-1"],
-    ["Grupo A", "Equipo de ejemplo", "alias-2"],
     ["", "", ""]
   ]);
   hoja.autoResizeColumns(1, 3);

@@ -1,0 +1,50 @@
+"""Comprobaciones estáticas del material público de Adviento.py.
+
+Ejecutar desde la raíz del repositorio:
+    python3 tools/validar.py
+"""
+
+import json
+import pathlib
+import re
+import sys
+
+import nbformat
+
+ROOT = pathlib.Path(__file__).resolve().parents[1]
+errores = []
+
+for ruta in ROOT.glob("data/*.json"):
+    try:
+        json.loads(ruta.read_text())
+    except Exception as exc:
+        errores.append(f"{ruta.relative_to(ROOT)}: JSON inválido: {exc}")
+
+for ruta in ROOT.glob("notebooks/*.ipynb"):
+    try:
+        notebook = nbformat.read(ruta, as_version=4)
+        nbformat.validate(notebook)
+        if any(celda.get("outputs") for celda in notebook.cells):
+            errores.append(f"{ruta.relative_to(ROOT)}: contiene outputs guardados")
+    except Exception as exc:
+        errores.append(f"{ruta.relative_to(ROOT)}: notebook inválido: {exc}")
+
+for ruta in list(ROOT.glob("*.html")) + list((ROOT / "docs").glob("*.html")):
+    texto = ruta.read_text()
+    for enlace in re.findall(r'(?:href|src)="([^"]+)"', texto):
+        if enlace.startswith(("http", "#", "mailto:")):
+            continue
+        local = enlace.split("#")[0].split("?")[0]
+        if not local:
+            continue
+        destino = (ruta.parent / local).resolve()
+        if not destino.exists():
+            errores.append(f"{ruta.relative_to(ROOT)} -> {enlace}: no existe")
+
+if errores:
+    print("Validación con errores:")
+    for error in errores:
+        print("-", error)
+    sys.exit(1)
+
+print("Validación estática correcta.")
